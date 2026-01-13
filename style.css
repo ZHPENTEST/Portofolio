@@ -1,0 +1,66 @@
+
+        html { scroll-behavior: smooth; }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-text { text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff; }
+        .neon-border { box-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff; }
+        .skill-bar {
+            height: 8px;
+            background: linear-gradient(90deg, #00f0ff 0%, #a855f7 100%);
+            border-radius: 4px;
+        }
+        .typing-text {
+            border-right: 3px solid #00f0ff;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+        @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: #00f0ff } }
+        
+        .glitch:hover { animation: glitch-anim 0.3s cubic-bezier(.25,.46,.45,.94) both infinite; }
+        @keyframes glitch-anim {
+            0% { transform: translate(0); }
+            20% { transform: translate(-3px, 3px); }
+            40% { transform: translate(-3px, -3px); }
+            60% { transform: translate(3px, 3px); }
+            80% { transform: translate(3px, -3px); }
+            100% { transform: translate(0); }
+        }
+/* Custom Cursor */
+#custom-cursor {
+    width: 20px;
+    height: 20px;
+    background: rgba(0, 240, 255, 0.5);
+    border: 2px solid #00f0ff;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.1s ease;
+}
+
+/* Scroll Progress Bar */
+#progress-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    z-index: 100;
+}
+#progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #00f0ff, #a855f7);
+    width: 0%;
+}
+
+/* Hover Effect untuk Cursor */
+.cursor-hover {
+    transform: scale(2.5);
+    background: rgba(168, 85, 247, 0.3) !important;
+    border-color: #a855f7 !important;
+}

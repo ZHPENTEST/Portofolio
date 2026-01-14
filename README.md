@@ -1,53 +1,93 @@
-# 👨‍💻 ZharifEirfan - Futuristic Portfolio
 
-[![Status](https://img.shields.io/badge/Status-Live-electric?style=for-the-badge&logo=github)](https://ZHPENTEST.github.io)
-[![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)](LICENSE)
+# 🛡️ ZHPENTESTER - Futuristic Cybersecurity Portfolio
 
-Selamat datang ke repositori portfolio saya. Projek ini merupakan sebuah laman web **Frontend Stack Developer** yang direka dengan estetik cyberpunk, memfokuskan kepada interaktiviti tinggi dan pengalaman pengguna yang lancar.
+![Version](https://img.shields.io/badge/version-4.0.1-blue.svg)
+![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
+![Security](https://img.shields.io/badge/access-authorized-orange.svg)
 
-## 🚀 Ciri-Ciri Utama (Significant Features)
+Portfolio peribadi bertema **Cybersecurity & Dark Terminal** yang dibina menggunakan teknologi web moden. Website ini menampilkan estetik futuristik dengan integrasi fungsional untuk mempamerkan projek pembangunan aplikasi dan penyelidikan sekuriti.
 
--   **Cyberpunk UI/UX**: Menggunakan Vanta.js untuk latar belakang rangkaian dinamik dan Tailwind CSS untuk reka bentuk moden.
--   **EmailJS Integration**: Borang kenalan berfungsi sepenuhnya tanpa perlukan backend (Serverless).
--   **GSAP & ScrollTrigger**: Animasi skrol yang halus dan interaktif.
--   **Custom Cursor & Progress Bar**: Pengalaman navigasi premium yang mengekor pergerakan tetikus.
--   **Responsive Design**: Dioptimumkan sepenuhnya untuk paparan mudah alih, tablet, dan desktop.
+
+
+---
 
 ## 🛠️ Tech Stack
 
-| Kategori | Teknologi |
-| :--- | :--- |
-| **Frontend** | HTML5, Tailwind CSS, JavaScript (ES6+) |
-| **Animations** | GSAP, Vanta.js, Three.js |
-| **Tools** | EmailJS, Feather Icons, Google Fonts |
-| **Deployment** | GitHub Pages |
+Laman web ini dibina menggunakan kombinasi alat berprestasi tinggi:
+* **Frontend:** [Tailwind CSS](https://tailwindcss.com/) (Styling & Layout)
+* **Visual FX:** [Vanta.js](https://www.vantajs.com/) & [Three.js](https://threejs.org/) (Interactive Background)
+* **Icons:** [Feather Icons](https://feathericons.com/)
+* **Email Engine:** [EmailJS](https://www.emailjs.com/) (Client-side email transmission)
+* **Fonts:** Orbitron & Poppins via Google Fonts
 
-## 📸 Paparan Skrin
+---
 
-*(Anda boleh masukkan gambar screenshot di sini)*
-`![Screenshot Portfolio](https://via.placeholder.com/800x400?text=Preview+Portfolio+Cyberpunk)`
+## 🚀 Ciri-Ciri Utama
 
-## ⚙️ Cara Pemasangan Lokal
+- **Glassmorphism UI:** Reka bentuk kad yang telus dan moden.
+- **Responsive Design:** Dioptimumkan sepenuhnya untuk paparan Mobile, Tablet, dan Desktop.
+- **Interactive Background:** Animasi jaring-jaring (Net) yang bertindak balas dengan pergerakan kursor.
+- **Custom Cursor:** Penunjuk tetikus khas berwarna neon cyan.
+- **Functional Contact Form:** Borang yang menghantar mesej terus ke inbox emel tanpa memerlukan pelayan (Serverless).
 
-Jika anda ingin menjalankan projek ini secara lokal:
+---
 
-1. Klon repositori ini:
-   ```bash
-   git clone [https://github.com/ZHPENTEST/ZHPENTEST.github.io.git](https://github.com/ZHPENTEST/ZHPENTEST.github.io.git)
-Buka fail index.html menggunakan Live Server (VS Code extension).
+## 📂 Struktur Projek
 
-Pastikan anda menukar konfigurasi EmailJS dalam index.html:
+```text
+.
+├── index.html        # Fail utama (HTML, CSS, JS)
+├── assets/           # Folder untuk gambar & media (jika ada)
+│   └── profile.jpeg  # Gambar profil Zharif
+└── README.md         # Dokumentasi projek
 
-JavaScript
+```
 
-emailjs.init("YOUR_PUBLIC_KEY");
-📬 Hubungi Saya
-Saya sentiasa terbuka untuk kolaborasi atau peluang pekerjaan.
+---
 
-Telegram: @Zharif_H
+## 🔧 Cara Setup (Local)
 
-WhatsApp: +6011-6390 3915
+1. **Clone** repositori ini ke dalam komputer anda:
+```bash
+git clone [https://github.com/ZHPENTEST/my-portfolio.git](https://github.com/ZHPENTEST/my-portfolio.git)
 
-Instagram: @eirfan_66
+```
 
-Diuruskan dengan ❤️ oleh Zharif Eirfan
+
+2. Buka fail `index.html` menggunakan browser pilihan anda atau **Live Server** di VS Code.
+3. **Aktifkan Emel:**
+Gantikan ID berikut di dalam fail `index.html` dengan ID dari dashboard [EmailJS](https://dashboard.emailjs.com/):
+* `YOUR_PUBLIC_KEY`
+* `YOUR_SERVICE_ID`
+* `YOUR_TEMPLATE_ID`
+
+
+
+---
+
+## 👤 Author
+
+**Zharif Eirfan (ZHPENTESTER)**
+
+* **GitHub:** [@ZHPENTEST](https://github.com/ZHPENTEST)
+* **Instagram:** [@eirfan_66](https://www.google.com/search?q=https://instagram.com/eirfan_66)
+* **Specialization:** Security Research & Frontend Development
+
+---
+
+## 📜 Lesen
+
+Projek ini dilesenkan di bawah MIT License. Anda bebas untuk menggunakan dan mengubah suai kod ini.
+
+```
+
+---
+
+### Tip Tambahan untuk GitHub:
+1.  **Gambar Demo**: Jika kamu sudah *host* website ini, ambil satu tangkapan skrin (*screenshot*) dan letakkan pautannya di bahagian atas README supaya orang boleh nampak rupa website kamu terus dari GitHub.
+2.  **Emoji**: Saya gunakan emoji untuk memberikan gaya "Hacker" yang lebih mesra.
+3.  **Badge**: Badge di bahagian atas (Version, Status) membuatkan repositori kamu nampak sangat profesional seperti projek *open-source* yang besar.
+
+Adakah `README.md` ini sudah cukup lengkap atau kamu mahu saya tambah bahagian lain seperti **"Future Updates"**?
+
+```

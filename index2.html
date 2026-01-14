@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZHPENTESTER | Cybersecurity Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <script type="text/javascript">
+       (function(){
+          // GANTIKAN "YOUR_PUBLIC_KEY" dengan Public Key dari akaun EmailJS kamu
+          emailjs.init("94HcACrSqJiEGO-9w");
+       })();
+    </script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darker: '#020617',
+                        electric: '#00f0ff',
+                        neonPurple: '#a855f7',
+                    },
+                    fontFamily: {
+                        orbitron: ['Orbitron', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-card {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-text { text-shadow: 0 0 10px #00f0ff; }
+        .neon-border { box-shadow: 0 0 15px rgba(0, 240, 255, 0.3); }
+        
+        #custom-cursor {
+            width: 20px; height: 20px;
+            background: rgba(0, 240, 255, 0.3);
+            border: 2px solid #00f0ff;
+            border-radius: 50%;
+            position: fixed; pointer-events: none;
+            z-index: 9999; transition: transform 0.1s ease;
+            transform: translate(-50%, -50%);
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #020617; }
+        ::-webkit-scrollbar-thumb { background: #00f0ff; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-darker text-white font-poppins overflow-x-hidden">
+
+    <div id="custom-cursor"></div>
+    <div id="vanta-bg" class="fixed top-0 left-0 w-full h-full z-0"></div>
+
+    <div class="relative z-10">
+        <header class="container mx-auto px-6 py-8">
+            <nav class="flex justify-between items-center">
+                <div class="text-2xl font-bold font-orbitron text-electric neon-text">ZHPENTESTER</div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                    <a href="#home" class="hover:text-electric transition">Home</a>
+                    <a href="#projects" class="hover:text-electric transition">Projects</a>
+                    <a href="#contact" class="hover:text-electric transition">Contact</a>
+                </div>
+                <i data-feather="shield" class="text-electric animate-pulse"></i>
+            </nav>
+        </header>
+
+        <section id="home" class="container mx-auto px-6 py-20 md:py-32 flex flex-col md:flex-row items-center relative z-10">
+    <div class="md:w-1/2 mb-12 md:mb-0">
+        <h1 class="text-4xl md:text-6xl font-bold font-orbitron text-white mb-4">
+            Halo, Saya <span class="text-electric neon-text glitch cursor-pointer">Zharif Eirfan</span>
+        </h1>
+        <div class="inline-block">
+            <h2 class="text-2xl md:text-4xl font-orbitron text-white mb-6 typing-text">Frontend Stack Developer</h2>
+        </div>
+        
+        <p class="text-lg mb-6 max-w-lg text-gray-300">Saya membangun pengalaman web futuristik dengan teknologi mutakhir dan desain elegan.</p>
+
+        <div class="glass-card p-4 font-mono text-sm text-green-400 rounded-lg border-l-4 border-electric shadow-lg max-w-md mb-8">
+            <div class="flex space-x-2 mb-2">
+                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+            </div>
+            <p class="mb-1"><span class="text-electric">zhp@pentester:</span><span class="text-white">~</span>$ neofetch</p>
+            <p>> <span class="text-white">OS:</span> Kali Linux / Web</p>
+            <p>> <span class="text-white">Status:</span> <span class="animate-pulse">Active_Scanning...</span></p>
+            <p>> <span class="text-white">Location:</span> Malaysia</p>
+            <p>> <span class="text-white">Focus:</span> Web Security & Frontend</p>
+        </div>
+
+        <div class="flex flex-wrap gap-4 mt-6">
+            <a href="#projects" class="px-8 py-3 bg-gradient-to-r from-electric to-neonPurple rounded-full font-bold text-dark hover:scale-105 transition transform flex items-center">
+                Lihat Projek
+            </a>
+            <a href="https://github.com/ZHPENTEST" target="_blank" class="px-8 py-3 border-2 border-electric rounded-full font-bold text-electric hover:bg-electric hover:text-dark transition flex items-center">
+                <i data-feather="github" class="mr-2 w-5 h-5"></i> GitHub Saya
+            </a>
+            <a href="https://github.com/Youtube36" target="_blank" class="text-gray-400 hover:text-electric transition flex items-center mt-2 underline text-sm">
+    <i data-feather="link" class="mr-1 w-4 h-4"></i> Visit Second GitHub
+            </a>
+        </div>
+    </div>
+
+    <div class="md:w-1/2 flex justify-center">
+        <div class="relative">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-electric opacity-20 absolute -z-10 animate-pulse"></div>
+            <img src="WhatsApp Image 2025-09-15 at 4.58.39 PM (1).jpeg" alt="Developer" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-4 border-electric neon-border">
+            </div>
+        </section>
+
+        <section id="projects" class="container mx-auto px-6 py-20">
+            <h2 class="text-3xl md:text-5xl font-bold font-orbitron text-white mb-12 text-center">My <span class="text-electric neon-text">Projects</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="glass-card rounded-xl p-6 transition duration-500 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="h-48 bg-gray-800 rounded-lg mb-4 overflow-hidden flex-shrink-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLUrovR4NI04sOpPTq_PwUMDQE1m2ozwlOfw&s" class="project-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold font-orbitron mb-2 text-white">Ewallet</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">A futuristic admin dashboard with real-time analytics.</p>
+                    <div class="mt-auto">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">Python</span>
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">Node.js</span>
+                        </div>
+                        <a href="https://github.com/ZHPENTEST/EWALLET" target="_blank" class="text-electric inline-flex items-center hover:underline">View Project <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl p-6 transition duration-500 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="h-48 bg-gray-800 rounded-lg mb-4 overflow-hidden flex-shrink-0">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/14/b5/2f/the-maker-cafe.jpg?w=900&h=500&s=1" class="project-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold font-orbitron mb-2 text-white">1Putra Cafe</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Restaurant management system with elegant UI and ordering features.</p>
+                    <div class="mt-auto">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">HTML</span>
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">JS</span>
+                        </div>
+                        <a href="https://github.com/ZHPENTEST/MINI-PROJEk" target="_blank" class="text-electric inline-flex items-center hover:underline">View Project <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl p-6 transition duration-500 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="h-48 bg-gray-800 rounded-lg mb-4 overflow-hidden flex-shrink-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQcALUHhOk9gJbtczTYOfCEDV8aV5TeCAWFg&s" class="project-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold font-orbitron mb-2 text-white">Security-Encryptor</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Security tool for text encryption.</p>
+                    <div class="mt-auto">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">Python</span>
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">Flask</span>
+                        </div>
+                        <a href="https://github.com/ZHPENTEST/security" target="_blank" class="text-electric inline-flex items-center hover:underline">View Project <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl p-6 transition duration-500 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="h-48 bg-gray-800 rounded-lg mb-4 overflow-hidden flex-shrink-0">
+                        <img src="https://codedthemes.com/wp-content/uploads/edd/2025/08/able_pro_bootstrap.webp" class="project-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold font-orbitron mb-2 text-white">ZhaDash</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">A high-performance modern admin dashboard.</p>
+                    <div class="mt-auto">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">ReactJs</span>
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">JS</span>
+                        </div>
+                        <a href="https://github.com/ZHPENTEST/ZhaDash" target="_blank" class="text-electric inline-flex items-center hover:underline">View Project <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl p-6 transition duration-500 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="h-48 bg-gray-800 rounded-lg mb-4 overflow-hidden flex-shrink-0">
+                        <img src="https://etimg.etb2bimg.com/photo/113047605.cms" class="project-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold font-orbitron mb-2 text-white">Kenangan_Senja</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Coffee Ecommerce aesthetic UI.</p>
+                    <div class="mt-auto">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">HTML</span>
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">JS</span>
+                        </div>
+                        <a href="https://github.com/Youtube36/coffee" target="_blank" class="text-electric inline-flex items-center hover:underline">View Project <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl p-6 transition duration-500 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="h-48 bg-gray-800 rounded-lg mb-4 overflow-hidden flex-shrink-0">
+                        <img src="https://i.ytimg.com/vi/yfrmL4NbxhU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC7VoV998xtyn8qN0C6BNZlGzmkWQ" class="project-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold font-orbitron mb-2 text-white">Thailand Food</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Interactive application for ordering Thailand cuisines.</p>
+                    <div class="mt-auto">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">ChatGPT API</span>
+                            <span class="px-3 py-1 bg-dark text-electric text-xs rounded-full uppercase">JS</span>
+                        </div>
+                        <a href="https://github.com/Youtube36/thai.github.io" target="_blank" class="text-electric inline-flex items-center hover:underline">View Project <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="container mx-auto px-6 py-24 border-t border-white/5">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="glass-card p-8 rounded-3xl border border-white/10">
+                    <h3 class="text-2xl font-bold font-orbitron mb-8 text-electric">SEND MESSAGE</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" name="from_name" id="from_name" placeholder="Name" required class="w-full bg-darker border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-electric outline-none transition">
+                            <input type="email" name="reply_to" id="reply_to" placeholder="Email" required class="w-full bg-darker border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-electric outline-none transition">
+                        </div>
+                        <input type="text" name="subject" id="subject" placeholder="Subject" required class="w-full bg-darker border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-electric outline-none transition">
+                        <textarea name="message" id="message" rows="5" placeholder="Your Message" required class="w-full bg-darker border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-electric outline-none transition"></textarea>
+                        <button type="submit" id="button-send" class="w-full py-4 bg-electric text-darker font-bold rounded-xl hover:bg-white transition-all font-orbitron uppercase text-sm tracking-widest">
+                            TRANSMIT MESSAGE
+                        </button>
+                    </form>
+                </div>
+                <div class="flex flex-col justify-center space-y-10">
+                    <div class="space-y-4">
+                        <h2 class="text-4xl font-bold font-orbitron uppercase">Establish <span class="text-electric italic">Connection</span></h2>
+                        <p class="text-gray-400">Hubungi saya untuk sebarang kolaborasi teknikal atau audit sekuriti.</p>
+                    </div>
+                    <div class="flex gap-6">
+                        <a href="https://instagram.com/eirfan_66" target="_blank" class="p-4 glass-card rounded-2xl hover:text-electric transition"><i data-feather="instagram"></i></a>
+                        <a href="https://github.com/ZHPENTEST" target="_blank" class="p-4 glass-card rounded-2xl hover:text-electric transition"><i data-feather="github"></i></a>
+                        <a href="mailto:zharif@example.com" class="p-4 glass-card rounded-2xl hover:text-electric transition"><i data-feather="mail"></i></a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-3 h-3 bg-green-500 rounded-full animate-ping"></div>
+                        <span class="font-mono text-xs tracking-widest uppercase">Available for freelance</span>
+                    </div>
+                </div>
+            </div>
+            <footer class="mt-24 text-center text-gray-600 text-[10px] font-mono tracking-[0.5em] uppercase">
+                &copy; 2026 ZHPENTESTER // BUILT FOR THE SECURE WEB
+            </footer>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    
+    <script>
+        // Init Icons
+        feather.replace();
+
+        // Vanta Background
+        VANTA.NET({
+            el: "#vanta-bg",
+            mouseControls: true, touchControls: true, minHeight: 200.00, minWidth: 200.00,
+            scale: 1.00, scaleMobile: 1.00, color: 0x00f0ff, backgroundColor: 0x020617,
+            points: 12.00, maxDistance: 20.00, spacing: 16.00
+        });
+
+        // Custom Cursor
+        const cursor = document.getElementById("custom-cursor");
+        window.addEventListener("mousemove", (e) => {
+            cursor.style.left = e.clientX + "px";
+            cursor.style.top = e.clientY + "px";
+        });
+
+        // EmailJS Logic
+        const btn = document.getElementById('button-send');
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            btn.innerText = 'TRANSMITTING...';
+
+            const serviceID = 'service_yrd4agn'; // Ganti dengan ID kamu
+            const templateID = 'template_q7ucofc'; // Ganti dengan ID kamu
+
+            emailjs.sendForm(serviceID, templateID, this)
+                .then(() => {
+                    btn.innerText = 'TRANSMITTED!';
+                    alert('Message sent successfully!');
+                    this.reset();
+                }, (err) => {
+                    btn.innerText = 'FAILED';
+                    alert(JSON.stringify(err));
+                });
+        });
+    </script>
+</body>
+</html>
